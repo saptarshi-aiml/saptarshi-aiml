@@ -33,21 +33,13 @@
 
 <br/>
 
-<a href="https://github.com/saptarshi-aiml/DesignCraft-Studio">
-  <img src="./assets/project-designcraft.svg" width="49%" alt="DesignCraft Studio" />
-</a>
-<a href="https://github.com/saptarshi-aiml/J-Cafe">
-  <img src="./assets/project-jcafe.svg" width="49%" alt="J-Cafe" />
-</a>
-
-<br/>
-
-<a href="https://github.com/saptarshi-aiml/Attendance-Tracker">
-  <img src="./assets/project-attendance.svg" width="49%" alt="Attendance Tracker" />
-</a>
-<a href="https://github.com/saptarshi-aiml/To-Do-List-App">
-  <img src="./assets/project-todo.svg" width="49%" alt="To-Do List App" />
-</a>
+<div align="center">
+  <a href="https://github.com/saptarshi-aiml/dcraftstudio"><img src="./assets/project-designcraft.svg" width="49%" alt="DesignCraft Studio" /></a>
+  <a href="https://github.com/saptarshi-aiml/J-CAFE"><img src="./assets/project-jcafe.svg" width="49%" alt="J-Cafe" /></a>
+  <br/>
+  <a href="https://github.com/saptarshi-aiml/Attendance-tracker"><img src="./assets/project-attendance.svg" width="49%" alt="Attendance Tracker" /></a>
+  <a href="https://github.com/saptarshi-aiml/todo-list-app"><img src="./assets/project-todo.svg" width="49%" alt="To-Do List App" /></a>
+</div>
 
 <br/><br/>
 
