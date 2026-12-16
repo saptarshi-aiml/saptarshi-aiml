@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 45" width="1000" height="45" role="img" aria-label="05 GitHub Statistics">
+  <defs>
+    <linearGradient id="h5Bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#061224" />
+      <stop offset="100%" stop-color="#091a30" />
+    </linearGradient>
+    <linearGradient id="h5Tab" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#2ad4ff" />
+    </linearGradient>
+    <filter id="h5Glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <polygon points="18,6 982,6 992,16 992,39 8,39 8,16" fill="url(#h5Bg)" stroke="#00e5ff" stroke-width="1.2" stroke-opacity="0.55" />
+  <polygon points="8,6 274,6 256,39 8,39" fill="url(#h5Tab)" />
+  <text x="26" y="27" fill="#031321" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1.2">
+    05 // GITHUB STATISTICS
+  </text>
+  <line x1="274" y1="22" x2="770" y2="22" stroke="#00e5ff" stroke-width="0.7" stroke-opacity="0.22" />
+  <text x="970" y="27" text-anchor="end" fill="#8bb9d9" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.2" letter-spacing="1">
+    LIVE METRICS • @saptarshi-aiml
+  </text>
+  <path d="M 8 28 L 8 16 L 18 6 L 44 6" fill="none" stroke="#00e5ff" stroke-width="2.2" filter="url(#h5Glow)" />
+  <line x1="948" y1="6" x2="982" y2="6" stroke="#00e5ff" stroke-width="2" filter="url(#h5Glow)" />
+</svg>

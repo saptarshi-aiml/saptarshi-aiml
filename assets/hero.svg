@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Saptarshi Das - GitHub Profile Hero Banner">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050c18" />
+      <stop offset="50%" stop-color="#081529" />
+      <stop offset="100%" stop-color="#0a1f3a" />
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8be9ff" stop-opacity="0.48" />
+      <stop offset="45%" stop-color="#00b8ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#060d19" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonSurface" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#e8f9ff" />
+      <stop offset="28%" stop-color="#9ad8f0" />
+      <stop offset="62%" stop-color="#35688f" />
+      <stop offset="100%" stop-color="#0c2038" />
+    </radialGradient>
+
+    <radialGradient id="leftAura" cx="15%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#060d19" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cyanText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="55%" stop-color="#00d8ff" />
+      <stop offset="100%" stop-color="#47b8ff" />
+    </linearGradient>
+
+    <linearGradient id="frameStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#00a8cc" stop-opacity="0.55" />
+      <stop offset="70%" stop-color="#00a8cc" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="shootGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#a8f5ff" stop-opacity="0.95" />
+    </linearGradient>
+
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glowText" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="hudGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00e5ff" stroke-width="0.5" stroke-opacity="0.06" />
+    </pattern>
+
+    <clipPath id="heroClip">
+      <polygon points="30,10 970,10 990,30 990,236 962,264 38,264 10,236 10,30" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer subtle frame glow -->
+  <polygon points="30,10 970,10 990,30 990,236 962,264 38,264 10,236 10,30"
+           fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.35" filter="url(#glowSoft)" />
+
+  <!-- Main clipped banner content -->
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="1000" height="280" fill="url(#heroBg)" />
+    <rect x="0" y="0" width="1000" height="280" fill="url(#hudGrid)" />
+    <rect x="0" y="0" width="1000" height="280" fill="url(#leftAura)" />
+
+    <!-- Starfield -->
+    <g fill="#d8f8ff">
+      <circle cx="88" cy="52" r="0.9" opacity="0.55" />
+      <circle cx="145" cy="36" r="1.2" opacity="0.7" />
+      <circle cx="240" cy="60" r="0.8" opacity="0.45" />
+      <circle cx="318" cy="40" r="1.1" opacity="0.6" />
+      <circle cx="405" cy="68" r="0.9" opacity="0.5" />
+      <circle cx="468" cy="45" r="1.4" opacity="0.8" />
+      <circle cx="520" cy="82" r="0.8" opacity="0.45" />
+      <circle cx="566" cy="34" r="1.3" opacity="0.75" />
+      <circle cx="615" cy="70" r="1" opacity="0.6" />
+      <circle cx="670" cy="46" r="0.9" opacity="0.5" />
+      <circle cx="718" cy="108" r="1.1" opacity="0.65" />
+      <circle cx="635" cy="138" r="0.8" opacity="0.4" />
+      <circle cx="555" cy="155" r="1.1" opacity="0.45" />
+      <circle cx="490" cy="198" r="0.9" opacity="0.4" />
+      <circle cx="600" cy="210" r="1.2" opacity="0.55" />
+      <circle cx="925" cy="58" r="1.2" opacity="0.75" />
+      <circle cx="955" cy="95" r="0.8" opacity="0.5" />
+      <circle cx="940" cy="145" r="1" opacity="0.45" />
+      <circle cx="820" cy="32" r="0.9" opacity="0.6" />
+      <circle cx="770" cy="54" r="1.3" opacity="0.7" />
+    </g>
+
+    <!-- Shooting star -->
+    <line x1="728" y1="22" x2="646" y2="74" stroke="url(#shootGrad)" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="646" cy="74" r="1.8" fill="#e6fbff" filter="url(#glowSoft)" />
+
+    <!-- Moon atmospheric glow -->
+    <circle cx="808" cy="142" r="138" fill="url(#moonGlow)" />
+    <!-- Moon sphere -->
+    <circle cx="808" cy="142" r="88" fill="url(#moonSurface)" />
+    <!-- Subtle moon craters -->
+    <g fill="#1b4363" opacity="0.28">
+      <circle cx="776" cy="112" r="15" />
+      <circle cx="835" cy="100" r="9" />
+      <circle cx="798" cy="162" r="20" />
+      <circle cx="852" cy="154" r="12" />
+      <circle cx="760" cy="152" r="7" />
+    </g>
+    <!-- Crescent rim highlight -->
+    <path d="M 744 82 A 88 88 0 0 0 744 202" fill="none" stroke="#c8f6ff" stroke-width="2" stroke-opacity="0.75" filter="url(#glowSoft)" />
+
+    <!-- Layered cloud/mountain mist at bottom right -->
+    <path d="M 520 264 Q 595 215 675 232 Q 735 198 810 218 Q 885 186 990 216 L 990 264 Z"
+          fill="#0b223d" opacity="0.72" />
+    <path d="M 560 264 Q 650 230 740 242 Q 830 216 920 238 Q 958 228 990 236 L 990 264 Z"
+          fill="#061426" opacity="0.92" />
+
+    <!-- Stylized stargazer silhouette looking at the moon -->
+    <g transform="translate(765, 118)">
+      <!-- Subtle cyan rim light on back/shoulders -->
+      <path d="M 38 148 L 44 102 L 18 76 C 14 70 16 56 26 48 L 42 44 C 52 44 62 50 66 64 L 74 96 L 62 148 Z"
+            fill="#071324" stroke="#6ce8ff" stroke-width="1" stroke-opacity="0.45" />
+      <!-- Head -->
+      <circle cx="40" cy="28" r="15" fill="#071324" stroke="#85eeff" stroke-width="1" stroke-opacity="0.5" />
+      <!-- Hair tuft -->
+      <path d="M 26 24 C 24 12 38 7 50 13 C 56 16 57 24 53 29 C 48 19 36 16 26 24 Z" fill="#050d1a" />
+      <!-- Foreground seated arm -->
+      <path d="M 54 58 L 76 88 L 44 96 L 38 86 L 58 80 L 45 64 Z" fill="#050e1c" />
+    </g>
+
+    <!-- Distant left mountain silhouette -->
+    <path d="M 10 264 L 10 226 L 86 246 L 178 232 L 265 256 L 340 244 L 440 264 Z"
+          fill="#051120" opacity="0.82" />
+
+    <!-- Top HUD metadata bar -->
+    <line x1="10" y1="42" x2="990" y2="42" stroke="#00e5ff" stroke-width="0.6" stroke-opacity="0.22" />
+    <text x="48" y="30" fill="#8bb9d9" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="1.6">
+      // GITHUB PROFILE  •  v1.0
+    </text>
+    <text x="952" y="30" text-anchor="end" fill="#8be8ff" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" letter-spacing="1.8">
+      LEARN &gt; BUILD &gt; EXPLORE
+    </text>
+
+    <!-- Main Hero Name -->
+    <text x="64" y="138" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="4.5" fill="#f0f8ff">
+      SAPTARSHI
+      <tspan fill="url(#cyanText)" filter="url(#glowText)" dx="8">DAS</tspan>
+    </text>
+
+    <!-- Subtitle with glowing cursor -->
+    <text x="66" y="176" fill="#d8f4ff" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2.8">
+      EXPLORING <tspan fill="#00e5ff" opacity="0.85">//</tspan> BUILDING <tspan fill="#00e5ff" opacity="0.85">//</tspan> EVOLVING
+    </text>
+    <rect x="483" y="174" width="13" height="3" fill="#00e5ff" filter="url(#glowSoft)" />
+
+    <!-- Academic line -->
+    <text x="66" y="218" fill="#9bc0d9" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13.5" letter-spacing="2.2">
+      CSE (AI &amp; ML)  •  IEM, KOLKATA
+    </text>
+
+    <!-- Decorative left HUD vertical accent bars -->
+    <rect x="26" y="88" width="3" height="118" fill="#00e5ff" opacity="0.6" />
+    <rect x="19" y="114" width="2" height="58" fill="#00e5ff" opacity="0.3" />
+    <circle cx="27.5" cy="82" r="2.2" fill="#00e5ff" filter="url(#glowSoft)" />
+
+    <!-- Subtle inner scan line -->
+    <line x1="66" y1="234" x2="368" y2="234" stroke="#00e5ff" stroke-width="0.8" stroke-opacity="0.28" />
+    <polygon points="368,234 378,229 378,239" fill="#00e5ff" opacity="0.45" />
+  </g>
+
+  <!-- Main chamfered HUD border -->
+  <polygon points="30,10 970,10 990,30 990,236 962,264 38,264 10,236 10,30"
+           fill="none" stroke="url(#frameStroke)" stroke-width="1.6" />
+
+  <!-- Corner reinforced HUD brackets -->
+  <path d="M 10 62 L 10 30 L 30 10 L 92 10" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" filter="url(#glowSoft)" />
+  <path d="M 908 10 L 970 10 L 990 30 L 990 62" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" filter="url(#glowSoft)" />
+  <path d="M 10 198 L 10 236 L 38 264 L 118 264" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" filter="url(#glowSoft)" />
+  <path d="M 882 264 L 962 264 L 990 236 L 990 198" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" filter="url(#glowSoft)" />
+
+  <!-- Bottom center notch accent -->
+  <polygon points="392,264 404,256 596,256 608,264" fill="#060d19" stroke="#00e5ff" stroke-width="1.2" stroke-opacity="0.7" />
+  <line x1="432" y1="260" x2="568" y2="260" stroke="#00e5ff" stroke-width="1.8" stroke-opacity="0.75" />
+
+  <!-- Small decorative tick marks -->
+  <g stroke="#00e5ff" stroke-width="1.2" stroke-opacity="0.55">
+    <line x1="120" y1="10" x2="128" y2="10" />
+    <line x1="872" y1="10" x2="880" y2="10" />
+  </g>
+</svg>

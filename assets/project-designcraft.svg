@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 170" width="485" height="170" role="img" aria-label="DesignCraft Studio project card">
+  <defs>
+    <linearGradient id="dcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060f1e" />
+      <stop offset="100%" stop-color="#0a1c33" />
+    </linearGradient>
+    <linearGradient id="dcThumb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e" />
+      <stop offset="100%" stop-color="#13253d" />
+    </linearGradient>
+    <radialGradient id="dcSpot" cx="72%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#7dc8e8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#07111e" stop-opacity="0" />
+    </radialGradient>
+    <filter id="dcGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="dcClip">
+      <polygon points="16,6 469,6 479,16 479,154 469,164 16,164 6,154 6,16" />
+    </clipPath>
+    <clipPath id="dcThumbClip">
+      <rect x="20" y="22" width="184" height="126" rx="6" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#dcClip)">
+    <rect x="6" y="6" width="473" height="158" fill="url(#dcBg)" />
+
+    <!-- Left stylized UI thumbnail -->
+    <g clip-path="url(#dcThumbClip)">
+      <rect x="20" y="22" width="184" height="126" fill="url(#dcThumb)" />
+      <rect x="20" y="22" width="184" height="126" fill="url(#dcSpot)" />
+      <!-- Mini browser chrome -->
+      <rect x="20" y="22" width="184" height="16" fill="#091524" />
+      <circle cx="30" cy="30" r="2.2" fill="#3b5e7c" />
+      <circle cx="38" cy="30" r="2.2" fill="#3b5e7c" />
+      <circle cx="46" cy="30" r="2.2" fill="#00e5ff" opacity="0.7" />
+      <rect x="148" y="27" width="44" height="5" rx="2.5" fill="#1d3a59" />
+
+      <!-- Sculptural dark agency motif -->
+      <circle cx="156" cy="86" r="24" fill="#9fb7cc" opacity="0.24" />
+      <ellipse cx="156" cy="80" rx="14" ry="18" fill="#cbdbe8" opacity="0.82" />
+      <path d="M 134 148 Q 140 108 156 106 Q 172 108 178 148 Z" fill="#9bb2c7" opacity="0.75" />
+      <rect x="144" y="96" width="24" height="12" rx="4" fill="#a8bed1" opacity="0.75" />
+      <!-- Mini headline -->
+      <text x="34" y="78" fill="#f0f8ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">Design</text>
+      <text x="34" y="95" fill="#5ce8ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">Craft</text>
+      <rect x="34" y="105" width="66" height="3.5" rx="1.5" fill="#5c7c99" opacity="0.75" />
+      <rect x="34" y="113" width="48" height="3.5" rx="1.5" fill="#46637d" opacity="0.6" />
+      <rect x="34" y="124" width="42" height="10" rx="3" fill="#00e5ff" fill-opacity="0.22" stroke="#00e5ff" stroke-width="0.7" />
+    </g>
+    <rect x="20" y="22" width="184" height="126" rx="6" fill="none" stroke="#00e5ff" stroke-width="0.9" stroke-opacity="0.4" />
+
+    <!-- Right project details -->
+    <text x="224" y="54" fill="#f0f8ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="700">
+      DesignCraft Studio
+      <tspan fill="#00e5ff" dx="5" font-size="16">↗</tspan>
+    </text>
+
+    <text x="224" y="82" fill="#a9c2d8" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">
+      An agency-style website exploring
+    </text>
+    <text x="224" y="100" fill="#a9c2d8" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">
+      modern design and interactive UI.
+    </text>
+
+    <line x1="224" y1="118" x2="458" y2="118" stroke="#00e5ff" stroke-width="0.6" stroke-opacity="0.18" />
+
+    <!-- Language tags -->
+    <text x="224" y="140" fill="#00e5ff" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.4">
+      HTML <tspan fill="#557a99">•</tspan> CSS <tspan fill="#557a99">•</tspan> JavaScript
+    </text>
+  </g>
+
+  <!-- Chamfered border -->
+  <polygon points="16,6 469,6 479,16 479,154 469,164 16,164 6,154 6,16"
+           fill="none" stroke="#00e5ff" stroke-width="1.2" stroke-opacity="0.6" />
+  <path d="M 6 32 L 6 16 L 16 6 L 38 6" fill="none" stroke="#00e5ff" stroke-width="2.2" filter="url(#dcGlow)" />
+  <path d="M 446 164 L 469 164 L 479 154 L 479 138" fill="none" stroke="#00e5ff" stroke-width="2" filter="url(#dcGlow)" />
+</svg>
