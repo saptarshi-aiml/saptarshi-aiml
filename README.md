@@ -1,205 +1,176 @@
-<!-- ===================================================== -->
-<!--              SAPTARSHI DAS | PROFILE                -->
-<!-- ===================================================== -->
-
+<!-- ========================================== -->
+<!--               HERO BANNER                  -->
+<!-- ========================================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:071525,50:0D3150,100:087EAD&text=SAPTARSHI%20DAS&fontColor=EAF8FF&fontSize=48&fontAlignY=42&desc=EXPLORING%20%2F%2F%20BUILDING%20%2F%2F%20EVOLVING&descSize=14&descAlignY=68&animation=fadeIn" width="100%" alt="Saptarshi Das profile banner"/>
+<!-- TIP: To match the exact space/moon hero from the mockup, replace this capsule-render image with a custom banner uploaded to ./assets/banner.png -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061325,50:0a2540,100:00d4ff&height=220&section=header&text=SAPTARSHI%20DAS&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=CSE%20(AI%20%26%20ML)%20•%20IEM,%20KOLKATA&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
+
+<!-- Animated Monospace Subtitle -->
+<a href="https://github.com/saptarshi-aiml">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=EXPLORING+%2F%2F+BUILDING+%2F%2F+EVOLVING_;LEARN+%3E+BUILD+%3E+EXPLORE" alt="Typing SVG" />
+</a>
 
 <br/>
 
+<!-- Status & Social Pills -->
 <a href="https://github.com/saptarshi-aiml">
-  <img src="https://img.shields.io/badge/GITHUB-saptarshi--aiml-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=071525" />
+  <img src="https://img.shields.io/badge/saptarshi--aiml-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/saptarshi-das-50b650397/">
-  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=071525" />
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" />
 </a>
+<img src="https://img.shields.io/badge/✦_Still_figuring_things_out...-0D1117?style=for-the-badge&labelColor=0D1117&color=0A2540" alt="Status" />
 
 </div>
 
----
+<br/>
 
+<!-- ========================================== -->
+<!--   01 // DEVELOPER IDENTITY & 02 // GLANCE  -->
+<!-- ========================================== -->
 <table>
-<tr>
-<td width="65%" valign="top">
-
-### `01 // DEVELOPER IDENTITY`
-
-# Hello, I'm Saptarshi.
-
-I'm a **Computer Science & Engineering student specialising in AI & ML** at the **Institute of Engineering & Management (IEM), Kolkata**.
-
-Currently exploring software development, experimenting with web technologies and building projects to turn ideas into working experiences.
-
-I don't have everything figured out yet—and that's exactly what makes the journey interesting.
-
-**Current mindset:** Learn → Experiment → Build → Improve.
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=saptarshi-aiml&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&hide_title=true&rank_icon=github" width="100%" alt="GitHub overview"/>
-
-</td>
-</tr>
+  <tr>
+    <td width="62%" valign="top">
+      <img src="https://img.shields.io/badge/01_%2F%2F_DEVELOPER_IDENTITY-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="01 Developer Identity" />
+      <h3>Hello, I'm Saptarshi. 👋</h3>
+      <p>
+        I'm a <b>Computer Science & Engineering</b> student specialising in <b>Artificial Intelligence & Machine Learning</b> at <b>IEM, Kolkata</b>.
+      </p>
+      <p>
+        Currently exploring software development, experimenting with modern web technologies, and building projects to turn ideas into working experiences.
+      </p>
+      <blockquote>
+        <code>Learn → Experiment → Build → Improve</code>
+      </blockquote>
+      <p align="right"><i>"Dream. Code. Repeat."</i></p>
+    </td>
+    <td width="38%" valign="top">
+      <img src="https://img.shields.io/badge/02_%2F%2F_AT_A_GLANCE-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="02 At A Glance" />
+      <br/><br/>
+      🎓 <b>B.Tech CSE (AI & ML)</b><br/>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>IEM, Kolkata</sub><br/><br/>
+      💻 <b>Software Development</b><br/><br/>
+      🧠 <b>AI / Machine Learning</b><br/><br/>
+      🎨 <b>Creative Tech</b><br/><br/>
+      <sub><code>CURRENTLY EXPLORING...</code></sub><br/>
+      <img src="https://geps.dev/progress/65?dangerColor=00E5FF&warningColor=00E5FF&successColor=00E5FF" alt="Progress" />
+    </td>
+  </tr>
 </table>
 
----
+<br/>
 
-### `02 // SYSTEM SPECIFICATIONS`
+<!-- ========================================== -->
+<!--          03 // TECHNOLOGY STACK            -->
+<!-- ========================================== -->
+<img src="https://img.shields.io/badge/03_%2F%2F_TECHNOLOGY_STACK-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="03 Technology Stack" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**EDUCATION**
-
-- B.Tech — CSE (AI & ML)
-- Institute of Engineering & Management
-- Currently exploring and learning
-
-</td>
-<td width="50%" valign="top">
-
-**AREAS OF INTEREST**
-
-- Software Development
-- Frontend Development
-- Artificial Intelligence
-- Machine Learning
-- Creative Web Experiences
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <b>WEB TECHNOLOGIES</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JS" />
+    </td>
+    <td align="center" width="33%">
+      <b>TOOLS & FRAMEWORKS</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VSCode" />
+    </td>
+    <td align="center" width="33%">
+      <b>EXPLORING</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,astro&theme=dark" alt="React Tailwind Node Astro" />
+    </td>
+  </tr>
 </table>
 
-### `03 // TECHNOLOGY STACK`
+<br/>
 
-**WEB TECHNOLOGIES**
+<!-- ========================================== -->
+<!--          04 // SELECTED PROJECTS           -->
+<!-- ========================================== -->
+<img src="https://img.shields.io/badge/04_%2F%2F_SELECTED_PROJECTS-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="04 Selected Projects" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
-</p>
+<sub><i>A few experiments from my journey... →</i></sub>
 
-**TOOLS & WORKFLOW**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
-</p>
-
-<sub>Technologies and tools used in current projects. Skills and interests will evolve as I build more.</sub>
-
----
-
-### `04 // SELECTED PROJECTS`
-
-A collection of experiments, practical applications and web development projects.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/saptarshi-aiml/dcraftstudio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=saptarshi-aiml&repo=dcraftstudio&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" width="100%" alt="DesignCraft Studio repository card"/>
-</a>
-
-**DESIGNCRAFT STUDIO**
-
-An agency-style website exploring modern design, frontend development and interactive web experiences.
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/saptarshi-aiml/J-CAFE">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=saptarshi-aiml&repo=J-CAFE&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" width="100%" alt="J-Cafe repository card"/>
-</a>
-
-**J-CAFE**
-
-A cafe website concept built with HTML, CSS and JavaScript, focused on presenting a digital cafe experience.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/saptarshi-aiml/Attendance-tracker">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=saptarshi-aiml&repo=Attendance-tracker&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" width="100%" alt="Attendance Tracker repository card"/>
-</a>
-
-**ATTENDANCE TRACKER**
-
-A simple attendance calculator that helps students monitor attendance percentages and eligibility.
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/saptarshi-aiml/todo-list-app">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=saptarshi-aiml&repo=todo-list-app&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF" width="100%" alt="To-do List repository card"/>
-</a>
-
-**TO-DO LIST APP**
-
-A lightweight task management application built with HTML, CSS and JavaScript.
-
-</td>
-</tr>
+<!-- TIP: Add screenshots to an ./assets/ folder (e.g., ./assets/designcraft.png) and uncomment the <img> tags below to get the exact preview-card look! -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <!-- <img src="./assets/designcraft.png" width="100%" /> -->
+      <h4><a href="https://github.com/saptarshi-aiml/DesignCraft-Studio">DesignCraft Studio ↗</a></h4>
+      <p>An agency-style website exploring modern design and interactive UI.</p>
+      <sub><code>HTML</code> • <code>CSS</code> • <code>JavaScript</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <!-- <img src="./assets/jcafe.png" width="100%" /> -->
+      <h4><a href="https://github.com/saptarshi-aiml/J-Cafe">J-Cafe ↗</a></h4>
+      <p>A responsive cafe website concept with a clean and aesthetic UI.</p>
+      <sub><code>HTML</code> • <code>CSS</code> • <code>JavaScript</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <!-- <img src="./assets/attendance.png" width="100%" /> -->
+      <h4><a href="https://github.com/saptarshi-aiml/Attendance-Tracker">Attendance Tracker ↗</a></h4>
+      <p>Track attendance percentages with a simple and efficient tool.</p>
+      <sub><code>HTML</code> • <code>CSS</code> • <code>JavaScript</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <!-- <img src="./assets/todo.png" width="100%" /> -->
+      <h4><a href="https://github.com/saptarshi-aiml/To-Do-List-App">To-Do List App ↗</a></h4>
+      <p>A lightweight task manager to keep your tasks in check.</p>
+      <sub><code>HTML</code> • <code>CSS</code> • <code>JavaScript</code></sub>
+    </td>
+  </tr>
 </table>
 
+<br/>
+
+<!-- ========================================== -->
+<!--          05 // GITHUB STATISTICS           -->
+<!-- ========================================== -->
+<img src="https://img.shields.io/badge/05_%2F%2F_GITHUB_STATISTICS-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="05 GitHub Statistics" />
+
 <div align="center">
-
-<a href="https://github.com/saptarshi-aiml?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Explore all repositories"/>
-</a>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saptarshi-aiml&show_icons=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&border_color=00E5FF&border_radius=10" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saptarshi-aiml&layout=compact&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&border_color=00E5FF&border_radius=10" alt="Most Used Languages" />
 </div>
 
----
+<br/>
 
-### `05 // GITHUB ANALYTICS`
+<!-- ========================================== -->
+<!--        06 // CONTRIBUTION ACTIVITY         -->
+<!-- ========================================== -->
+<img src="https://img.shields.io/badge/06_%2F%2F_CONTRIBUTION_ACTIVITY-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="06 Contribution Activity" />
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=saptarshi-aiml&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" width="49%" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saptarshi-aiml&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" width="49%" alt="Most used languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=saptarshi-aiml&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub contribution streak"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saptarshi-aiml&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&area_color=00E5FF&border_color=00E5FF&hide_border=false" width="100%" alt="Contribution Graph" />
+  <br/>
+  <sub><code>CONSISTENCY BUILDS GREAT THINGS.</code></sub>
 </div>
 
----
+<br/>
 
-### `06 // CONTRIBUTION ACTIVITY`
+<!-- ========================================== -->
+<!--             07 // LET'S CONNECT            -->
+<!-- ========================================== -->
+<img src="https://img.shields.io/badge/07_%2F%2F_LET'S_CONNECT-00E5FF?style=flat-square&labelColor=00E5FF&color=00E5FF" alt="07 Let's Connect" />
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saptarshi-aiml&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-
+  <p>Interested in collaborating, discussing ideas, or just saying hi!</p>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn_—_Let's_Connect_→-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn Connect" />
+  </a>
+  <a href="https://github.com/saptarshi-aiml">
+    <img src="https://img.shields.io/badge/GitHub_—_Follow_the_Journey_→-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub Follow" />
+  </a>
 </div>
 
----
+<br/>
 
-### `07 // ESTABLISH CONNECTION`
-
-Interested in connecting with fellow developers, exchanging ideas, collaborating on projects and learning together.
-
+<!-- ========================================== -->
+<!--                  FOOTER                    -->
+<!-- ========================================== -->
 <div align="center">
-
-<a href="https://www.linkedin.com/in/saptarshi-das-50b650397/">
-<img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/saptarshi-aiml">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20THE%20JOURNEY-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**`STILL EXPLORING. ALWAYS BUILDING.`**
-
-<sub>Every project is a new experiment. Every experiment is a step forward.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087EAD,50:0D3150,100:071525&height=110&section=footer" width="100%" alt="Profile footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061325,50:0a2540,100:00d4ff&height=90&section=footer&text=STILL%20EXPLORING.%20ALWAYS%20BUILDING.&fontSize=14&fontColor=00E5FF&fontAlignY=68" width="100%" />
 </div>
