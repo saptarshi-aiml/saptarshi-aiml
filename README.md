@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/saptarshi--aiml-060d19?style=for-the-badge&logo=github&logoColor=00e5ff" alt="GitHub" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/saptarshi-das-50b650397/)">
   <img src="https://img.shields.io/badge/LinkedIn-060d19?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn" />
 </a>
 &nbsp;
